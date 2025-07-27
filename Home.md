@@ -1,4 +1,4 @@
-![Bread Slippers](https://i.ibb.co/QFhX1HcZ/logo.png)
+![Bread Slippers](https://i.ibb.co/WWnbzq38/bread-slippers-logo.png)
 
 ### 📖 About
 
